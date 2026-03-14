@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Travel Website</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<style>
+
+body{
+background:#f4f6f8;
+font-family:sans-serif;
+}
+
+/* navbar */
+.navbar{
+background:#e39a2d;
+}
+
+/* banner */
+.banner{
+background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+background-size:cover;
+background-position:center;
+height:450px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+font-size:48px;
+font-weight:bold;
+text-shadow:2px 2px 10px black;
+}
+
+/* section title */
+
+.section-title{
+text-align:center;
+margin:60px 0 30px 0;
+color:#e39a2d;
+font-weight:bold;
+}
+
+/* card */
+
+.card{
+border:none;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* footer */
+
+footer{
+background:#e39a2d;
+color:white;
+padding:30px;
+}
+
+/* social icons */
+
+.social-icons{
+display:flex;
+gap:15px;
+margin-top:15px;
+}
+
+.social-btn{
+width:50px;
+height:50px;
+background:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+color:black;
+text-decoration:none;
+transition:0.3s;
+}
+
+.social-btn:hover{
+transform:scale(1.1);
+background:#f1f1f1;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">เที่ยวไหนดี</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#">หน้าแรก</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#services">บริการ</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" data-bs-toggle="modal" data-bs-target="#myModal">ติดต่อเรา</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+
+</nav>
+
+<!-- Banner -->
+
+<div class="banner">
+
+<div>
+
+<h1>อยากไปเที่ยวที่ไหน?</h1>
+<p>ค้นพบสถานที่ท่องเที่ยวและบริการถ่ายภาพ</p>
+
+</div>
+
+</div>
+
+<!-- Services -->
+
+<div class="container" id="services">
+
+<h2 class="section-title">บริการของเรา</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff" class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">ไกด์นำเที่ยว</h5>
+
+<p class="card-text">
+บริการไกด์พาเที่ยวสถานที่ท่องเที่ยวชื่อดังทั่วประเทศ
+</p>
+
+<button class="btn btn-warning">ดูข้อมูลเพิ่มเติม</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32" class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">รับถ่ายภาพ</h5>
+
+<p class="card-text">
+บริการถ่ายภาพท่องเที่ยวและงานสำคัญต่างๆ
+</p>
+
+<button class="btn btn-warning">ดูข้อมูลเพิ่มเติม</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">ตกแต่งรูปภาพ</h5>
+
+<p class="card-text">
+บริการปรับแต่งภาพให้สวยงามระดับมืออาชีพ
+</p>
+
+<button class="btn btn-warning">ดูข้อมูลเพิ่มเติม</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal fade" id="myModal">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">ติดต่อเรา</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<label>เสนอหัวข้องานของคุณ</label>
+
+<textarea class="form-control"></textarea>
+
+</div>
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+
+<button class="btn btn-warning">ส่งข้อมูล</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer style="background:#e39a2d; color:white; padding:50px 0;">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-4">
+
+<h5>ไปด้วยกัน เว็บไซต์รวบรวมข้อมูลท่องเที่ยว</h5>
+
+<p>คาเฟ่ ร้านอาหาร ที่พัก</p>
+
+<div class="social-icons">
+
+<a href="https://facebook.com" target="_blank" class="social-btn">
+<i class="bi bi-facebook"></i>
+</a>
+
+<a href="https://www.tiktok.com" target="_blank" class="social-btn">
+<i class="bi bi-tiktok"></i>
+</a>
+
+<a href="https://instagram.com" target="_blank" class="social-btn">
+<i class="bi bi-instagram"></i>
+</a>
+
+<a href="https://twitter.com" target="_blank" class="social-btn">
+<i class="bi bi-twitter-x"></i>
+</a>
+
+<a href="https://youtube.com" target="_blank" class="social-btn">
+<i class="bi bi-youtube"></i>
+</a>
+
+<a href="https://line.me" target="_blank" class="social-btn">
+<i class="bi bi-line"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<ul class="list-unstyled">
+
+<li class="mb-2">หน้าแรก</li>
+<li class="mb-2">ข้อมูลท่องเที่ยว</li>
+<li class="mb-2">ที่เที่ยว</li>
+<li class="mb-2">คาเฟ่ ร้านอาหาร</li>
+<li class="mb-2">ที่พักทั่วไทย</li>
+
+</ul>
+
+</div>
+
+<div class="col-md-4">
+
+<h6>ติดต่อโฆษณา :</h6>
+
+<p>📧 E-mail : paiduaykan.com@gmail.com</p>
+
+<button class="btn btn-light">
+ขอรายละเอียดโฆษณา คลิก
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
